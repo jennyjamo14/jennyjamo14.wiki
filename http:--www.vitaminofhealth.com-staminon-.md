@@ -1,0 +1,3 @@
+<a href="http://www.vitaminofhealth.com/staminon/">Staminon</a> located slightly forward of the rectal area. It's primary function is to generate seminal fluid which assists in the transportation of sperm from the male to the female. The fluid travels through the urethra when the male has an erection. When <a href="http://www.vitaminofhealth.com/staminon/">Staminon</a> there is no erection, the urethra carries urine from the bladder as it exits the body. During normal healthy bodily functions, a healthy prostate gland, which is wrapped around the urethra, causes no problems. But an inflamed enlarged prostate will.
+
+For more information >>> <a href="http://www.vitaminofhealth.com/staminon/">http://www.vitaminofhealth.com/staminon/</a>
